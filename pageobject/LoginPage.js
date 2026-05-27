@@ -21,7 +21,7 @@ class LoginPage{
     }
 
     async getErrorMessage() {
-    await this.errorMessage.textContent();
-  }
+      return await this.errorMessage.textContent();
+    }
 }
 module.exports = {LoginPage};

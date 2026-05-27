@@ -42,7 +42,7 @@ test.describe('Successful Login', () => {
     await expect(productsContainer).toBeVisible();
   });
 
-  test.only('Verify landing on products page after successful login', async ({ page }) => {
+  test('Verify landing on products page after successful login', async ({ page }) => {
     // Re-login for this test (starting fresh)
     await page.goto('https://www.saucedemo.com/');
     await page.locator('input[name="user-name"]').fill('standard_user');

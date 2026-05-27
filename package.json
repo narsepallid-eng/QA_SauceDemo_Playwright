@@ -8,6 +8,11 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test tests/SauceApp.spec.js --project=chromium",
+    "test:api": "npx playwright test tests/restful-booker.spec.js --reporter=list"
+  },
   "devDependencies": {
     "@playwright/test": "^1.60.0",
     "@types/node": "^25.9.1"
